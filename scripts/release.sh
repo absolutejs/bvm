@@ -104,7 +104,7 @@ const file = process.argv[1];
 const pkg = JSON.parse(fs.readFileSync(file, "utf8"));
 pkg.version = process.argv[2];
 pkg.optionalDependencies = JSON.parse("{" + process.argv[3].replace(/,$/, "") + "}");
-pkg.files = ["bin", "README.md", "LICENSE"];
+pkg.files = [...new Set([...pkg.files, "LICENSE"])];
 fs.writeFileSync(file, JSON.stringify(pkg, null, "\t") + "\n");
 ' "$npm_dir/bvm/package.json" "$VERSION" "$optional"
 published @absolutejs/bvm || (cd "$npm_dir/bvm" && npm publish --access public)

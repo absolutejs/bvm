@@ -1,0 +1,23 @@
+{
+  "contract": 2,
+  "identity": {
+    "name": "@absolutejs/bvm",
+    "category": "tooling",
+    "tagline": "Install, switch and verify Bun versions across platforms",
+    "description": "Install, switch and verify Bun versions (official and AbsoluteJS builds) on Linux, macOS and Windows",
+    "docsUrl": "https://github.com/absolutejs/bvm/tree/main/npm/bvm"
+  },
+  "discovery": {
+    "intents": ["install, switch and verify Bun versions across platforms"],
+    "keywords": ["tooling", "bvm"]
+  },
+  "integration": {
+    "mode": "code-first",
+    "description": "Run the bvm command from the project directory."
+  },
+  "settings": {
+    "type": "object",
+    "properties": {}
+  },
+  "wiring": []
+}

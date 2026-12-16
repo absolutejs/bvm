@@ -1,15 +1,33 @@
 {
-	"name": "@absolutejs/bvm",
-	"version": "0.0.0",
-	"description": "Install, switch and verify Bun versions (official and AbsoluteJS builds) on Linux, macOS and Windows",
-	"license": "MIT",
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/absolutejs/bvm.git"
-	},
-	"bin": {
-		"bvm": "bin/bvm.js"
-	},
-	"files": ["bin", "README.md"],
-	"optionalDependencies": {}
+  "name": "@absolutejs/bvm",
+  "version": "0.0.0",
+  "description": "Install, switch and verify Bun versions (official and AbsoluteJS builds) on Linux, macOS and Windows",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/absolutejs/bvm.git"
+  },
+  "bin": {
+    "bvm": "bin/bvm.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "manifest.json",
+    "manifest.mjs",
+    "manifest.d.mts"
+  ],
+  "optionalDependencies": {},
+  "exports": {
+    "./*": "./*",
+    "./manifest": {
+      "types": "./manifest.d.mts",
+      "import": "./manifest.mjs",
+      "default": "./manifest.mjs"
+    },
+    "./manifest.json": "./manifest.json"
+  },
+  "absolutejs": {
+    "manifestContract": 2
+  }
 }
